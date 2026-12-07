@@ -1,7 +1,7 @@
 {
   "name": "@teplostanski/biome-config",
-  "version": "2.0.3",
-  "description": "Shared Biome formatting and lint rules",
+  "version": "2.1.0-beta",
+  "description": "Teplostanski's shared Biome configuration",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -12,6 +12,7 @@
   },
   "homepage": "https://github.com/teplostanski/biome-config#readme",
   "files": [
+    "dist",
     "biome-manifest.json",
     "configs"
   ],
@@ -27,18 +28,29 @@
   },
   "author": "Teplostanski Igor <hi@teplostanski.me>",
   "type": "module",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
     "prepare": "husky",
     "readme:update": "node scripts/update-readme.ts",
     "readme:check": "node scripts/update-readme.ts --check",
     "check": "biome check .",
     "check:fix": "biome check --write .",
-    "format": "biome format --write ."
+    "format": "biome format --write .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "husky": "9.1.7"
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "husky": "9.1.7",
+    "localbadge": "^0.1.0",
+    "tsdown": "^0.23.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   },
   "keywords": [
     "biome",
@@ -46,5 +58,16 @@
     "biome-plugin",
     "formatter",
     "lint"
-  ]
+  ],
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "citty": "^0.2.2",
+    "citty-plugin-no-color": "^1.0.0",
+    "jsonc-parser": "^3.3.1",
+    "picocolors": "^1.1.1",
+    "terminal-link": "^5.0.0"
+  },
+  "bin": {
+    "biome-config": "./dist/cli.mjs"
+  }
 }

@@ -1,3 +1,12 @@
 {
-  "extends": ["./configs/base.json"]
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "extends": ["configs/base.json"],
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "ignoreUnknown": true
+  }
 }
