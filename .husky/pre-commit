@@ -1,2 +1,3 @@
 pnpm readme:update --pre-commit
 pnpm check
+pnpm badge:coverage --silent

@@ -4,6 +4,7 @@
 [![Monthly downloads](https://npmx.dev/api/registry/badge/downloads/@teplostanski/biome-config?style=shieldsio&labelColor=0a0a0a)](https://npmx.dev/package/@teplostanski/biome-config)
 [![License](https://npmx.dev/api/registry/badge/license/@teplostanski/biome-config?style=shieldsio&labelColor=0a0a0a)](./LICENSE)
 [![Required Biome version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fteplostanski%2Fbiome-config%2Fmain%2Fpackage.json&query=%24.peerDependencies%5B%22%40biomejs%2Fbiome%22%5D&label=Biome&logo=biome&style=flat&labelColor=0a0a0a&color=60a5fa)](./package.json)
+![coverage](badges/coverage.svg)
 
 Shared Biome formatting and lint rules for TypeScript, JavaScript, JSON, Markdown, and YAML.
 <!-- biome-requirement:start -->
