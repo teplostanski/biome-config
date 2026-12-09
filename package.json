@@ -1,6 +1,6 @@
 {
   "name": "@teplostanski/biome-config",
-  "version": "2.1.0-beta",
+  "version": "2.1.0",
   "description": "Teplostanski's shared Biome configuration",
   "license": "MIT",
   "repository": {
